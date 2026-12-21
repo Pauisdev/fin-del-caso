@@ -14,3 +14,75 @@ The woman in question, (Grace Booth) was a 62 year old politician who made a lot
 - Why, a woman so important as her nobody noticed for 5 days when she died?
 ## Questions
 - What were these 'extremist' changes she had in mind?
+
+**prensa**
+
+# Take two
+
+The woman in question, (Grace Booth) was a 62 year old politician who made a lot of people angry after proposing extremist changes to the country if she became president. 
+
+-- 8:00 AM
+On this morning, her body guard calls the police since she's not picking up her phone nor answering the door. 
+-- 9:00 AM
+When the police arrived, they decided to force the door and they find her dead on the kitchen. After checking around, they decide to call a detective team.
+-- 11:00 AM, at the entrance
+**Police officer**: Thanks for coming, as you were made aware, today at around 9:15 AM we found Grace dead on her house. We are still unsure about the cause of death and whether this was a normal death or... something more.
+
+**Mike Leonard**: I see. As the leader of this detective team, I can assure you we'll find out what happened as soon as possible.
+
+**Police officer**: Thanks again. Oh, I almost forgot. The entrance lady told me to give you these as they're needed to roam around this campus. This is a private neighborhood, so they do not allow people to just walk in.
+
+**Kira Rose**: Thank you sir, we'll get going now. Amy, Josh, are you two ready? I know previous cases we had didn't involve possible murders or having to look at a corpse. But I'm sure you can both manage.
+
+**Josh Anderson**: I am, sorry for making you worry.
+
+**Amy Madison**: Me too, thanks Rose.
+
+**Police officer**: Can I ask you all a question? Aren't you all very young for this type of labor? Are you sure you can do it? We can call another team.
+
+**Mike Leonard**: Whilst our age might make you worry, we've been selected to join on this experimental team after we each showed our talents in some way. My way was through 3 years of excellent grades and being the best student in this field, for example. We'll be just fine.
+
+**Police officer**: ... Oh. I-I see. I'll leave you to it then.
+*Officer leaves*
+
+**Amy Madison**: ... Did you scare off a police officer again, Mike?
+
+**Kira Rose**: It's alright, let's get moving now. Is everyone wearing the special guest badges the officer gave us?
+
+**Amy Madison**: I sure am!
+
+**Mike Leonard**: I am not a child as to forget.
+
+**Josh Anderson**: Oh, sorry I did forget.
+*Puts badge*
+
+**Kira**: Okay, we should get going now. I think our first stop should be the entrance lady the officer told us about. That'll help us gather more information about the current situation.
+
+-- 11:15 AM, entrance
+**Old lady**: ... *texting on phone*
+**Old lady**: *BEEP BEEP*
+**Old lady**: *BOOP*
+
+**Amy**: Umm... m'am? Excus-
+
+**Old lady**: Oh for the love of god, more annoying faces to look at? And what now? Some kids?
+
+**Josh**: H-huh?
+
+**Mike Leonard**: ... We are the detective team, and we'll be handling this case. Be brief and tell us, did anything unusual happen between either yesterday night or this very morning?
+
+**Old lady**: Oh my. Well, when you say it with such passion I just gotta agree sweetheart.
+
+**Amy**: ...Did she just fall in love with him?
+
+**Josh**: I *really* don't wanna know.
+
+**Old lady**: Sooo, today I woke up, took a shower and put on my makeup like I always do. Don't I look just a-doooorable?
+
+**Mike**: ...
+**Mike**: Please, let's skip this part and just get to the point.
+
+**Old lady**: Alright sweetheart, but only because YOU ask~
+
+**Kira**: ...I'm sorry you two have to listen to this.
+
