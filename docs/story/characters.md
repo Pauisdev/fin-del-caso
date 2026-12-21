@@ -4,7 +4,7 @@
 - Status: In training
 - Badge EX date: 05/17/2015
 - Personality: Immature yet can manage on her own
-## Josh Keytohn
+## Josh Anderson
 - Gender: Male
 - Age: 18
 - Status: In training
