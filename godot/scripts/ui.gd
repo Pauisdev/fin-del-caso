@@ -1,4 +1,5 @@
 extends CanvasLayer
+var is_working = false
 
 func show_speaking_ui():
 	$TextBox.show()
@@ -24,3 +25,6 @@ func show_text(text: String) -> void:
 
 func is_showing_text() -> bool:
 	return $TextBox.visible
+
+func title(title_line: String) -> void:
+	$Title.show_locking(title_line)

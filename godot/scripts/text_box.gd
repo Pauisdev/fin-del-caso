@@ -13,11 +13,13 @@ func _process(delta: float) -> void:
 	$Text.visible_characters = characters_to_show
 	
 func read_list():
+	while $"../".is_working:
+		await sleep(0.1)
+	$"../".is_working = true
 	for line in line_wait_list:
 		show_text(line)
 		await sleep(len(line) / (text_speed as float))
-		print(line)
-		
+	$"../".is_working = false
 	line_wait_list.clear()
 	
 func show_locking(text: String) -> void:
