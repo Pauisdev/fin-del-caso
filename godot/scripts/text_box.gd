@@ -6,9 +6,23 @@ const SPECIAL_TEXTS = {
 	SKIP = "_SKIP"
 }
 
+var line_wait_list = []
+
 func _process(delta: float) -> void:
 	characters_to_show += delta * text_speed
 	$Text.visible_characters = characters_to_show
+	
+func read_list():
+	for line in line_wait_list:
+		show_text(line)
+		await sleep(len(line) / (text_speed as float))
+		print(line)
+		
+	line_wait_list.clear()
+	
+func show_locking(text: String) -> void:
+	line_wait_list.append(text)
+	read_list()
 	
 func show_text(text: String) -> void:
 	if text == SPECIAL_TEXTS.SKIP: 
@@ -21,9 +35,12 @@ func show_text(text: String) -> void:
 	characters_to_show = 0
 	$Text.text = text
 	
-func _input(event: InputEvent) -> void:
+func _input(_event: InputEvent) -> void:
 	if Input.is_action_just_pressed("click") and visible: # If any text is already showing, skip it
 		skip_text()
 		
 func skip_text() -> void:
 	show_text(SPECIAL_TEXTS.SKIP)
+
+func sleep(s: float):
+	await get_tree().create_timer(s).timeout

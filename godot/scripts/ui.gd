@@ -14,6 +14,10 @@ func show_non_speaking_ui():
 	$Badge.hide()
 	$Inventory.show()
 
+func say(text: String) -> void:
+	show_speaking_ui()
+	$TextBox.show_locking(text)
+
 func show_text(text: String) -> void:
 	show_speaking_ui()
 	$TextBox.show_text(text)
