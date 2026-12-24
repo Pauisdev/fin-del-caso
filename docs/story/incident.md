@@ -34,7 +34,7 @@ When the police arrived, they decided to force the door and they find her dead o
 
 **Josh Anderson**: What? They can just decide that on their own and deny us access?
 
-**Police officer**: Obviously not, but please just try to be nice and play along, will you? Everyone is very worried given the recent circumstances, they'll be a nice hint to the neighbors that you're all welcome in here.
+**Police officer**: Of course not, but please just try to be nice and play along, will you? Everyone is very worried given the recent circumstances, they'll be a nice hint to the neighbors that you're all welcome in here.
 
 **Josh Anderson**: Oh, I see.. Sorry for overreacting. *sad face*
 
