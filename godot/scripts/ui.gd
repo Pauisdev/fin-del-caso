@@ -1,49 +1,63 @@
 extends CanvasLayer
-var is_working = false
-var waiting_work = []
+signal finished_execution
 
+## Caution: Sends finished_execution. Use '_' for a silent alternative.
+func show_speaking():
+	_show_speaking()
+	finished_execution.emit()
 
-func _process(delta: float) -> void:
-	while is_working and not waiting_work.is_empty():
-		sleep(0.1)
+## Caution: Sends finished_execution. Use '_' for a silent alternative.
+func show_non_speaking():
+	_show_non_speaking()
+	finished_execution.emit()
 
-func show_speaking_ui():
+## Caution: Sends finished_execution. Use '_' for a silent alternative.
+func hide_all():
+	_hide_all()
+	finished_execution.emit()
+
+## Caution: Sends finished_execution. Use '_' for a silent alternative.
+func show_only_textbox():
+	_show_only_textbox()
+	finished_execution.emit()
+
+func say(text: String) -> void:
+	$TextBox.show_text(text)
+
+func title(title_text: String) -> void:
+	$Title.show_text(title_text)
+
+## Doesn't send finished_execution.
+func display_actor(actor_name: String) -> void:
+	$Actor.text = "#[color=#ff0]" + actor_name
+
+func _ready() -> void:
+	$TextBox.connect("show_finished", on_show_finished)
+	$Title.connect("show_finished", on_show_finished)
+
+func on_show_finished():
+	finished_execution.emit()
+
+func _show_speaking():
+	$Actor.show()
 	$TextBox.show()
 	$Shadow.show()
 	$Character.show()
 	$Badge.show()
 	$Inventory.hide()
 
-func show_non_speaking_ui():
+func _show_non_speaking():
+	$Actor.hide()
 	$TextBox.hide()
 	$Shadow.hide()
 	$Character.hide()
 	$Badge.hide()
 	$Inventory.show()
 
-func say(text: String) -> void:
-	$TextBox.show_locking(text)
+func _hide_all():
+	_show_non_speaking()
+	$Inventory.hide()
 
-func show_text(text: String) -> void:
-	show_speaking_ui()
-	$TextBox.show_text(text)
-
-func is_showing_text() -> bool:
-	return $TextBox.visible
-
-func title(title_line: String) -> void:
-	$Title.show_locking(title_line)
-
-func hide_all_ui():
-	if is_working:
-		waiting_work.append("hide_all_ui")
-	else:
-		show_non_speaking_ui()
-		$Inventory.hide()
-		
-func show_only_textbox():
-	hide_all_ui()
+func _show_only_textbox():
+	$Actor.show()
 	$TextBox.show()
-	
-func sleep(s: float):
-	await get_tree().create_timer(s).timeout

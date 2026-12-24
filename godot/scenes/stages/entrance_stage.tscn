@@ -1,12 +1,10 @@
 [gd_scene format=3 uid="uid://ccgllmgs10b58"]
 
-[ext_resource type="PackedScene" uid="uid://dk4u2h30u1a2" path="res://scenes/ui.tscn" id="1_qlt1t"]
-[ext_resource type="Script" uid="uid://duqxmjxekh5h" path="res://scripts/entrance_script.gd" id="1_s36qp"]
+[ext_resource type="Script" uid="uid://dtntgrhmwno4k" path="res://scripts/scene_script.gd" id="1_qlt1t"]
 
 [node name="EntranceStage" type="Node3D" unique_id=1550327472]
-script = ExtResource("1_s36qp")
-
-[node name="Ui" parent="." unique_id=1901409286 instance=ExtResource("1_qlt1t")]
+script = ExtResource("1_qlt1t")
+script_file = "uid://vry4otrqtf8b"
 
 [node name="Cam" type="Camera3D" parent="." unique_id=1626594047]
 current = true

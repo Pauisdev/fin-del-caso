@@ -21,13 +21,13 @@ offset_right = 1008.0
 offset_bottom = 534.0
 theme_override_fonts/normal_font = ExtResource("4_wm3ai")
 theme_override_font_sizes/normal_font_size = 48
+text = "Placeholder title"
 horizontal_alignment = 1
 vertical_alignment = 1
 script = ExtResource("3_7dvkv")
 text_speed = 20
 
 [node name="TextBox" type="TextureRect" parent="." unique_id=1160549661]
-visible = false
 texture_filter = 1
 texture = ExtResource("2_x4jx1")
 script = ExtResource("3_cgfq5")
@@ -47,14 +47,12 @@ text = "Placeholder text."
 visible_characters_behavior = 1
 
 [node name="Shadow" type="TextureRect" parent="." unique_id=1555713273]
-visible = false
 texture_filter = 1
 offset_right = 1024.0
 offset_bottom = 768.0
 texture = ExtResource("3_gdt2y")
 
 [node name="Character" type="TextureRect" parent="." unique_id=1076876250]
-visible = false
 texture_filter = 1
 offset_right = 1024.0
 offset_bottom = 768.0
@@ -89,3 +87,15 @@ scale_amount_min = 0.0
 scale_amount_max = 5.0
 color = Color(1, 1, 1, 0.7058824)
 script = ExtResource("6_p7vwb")
+
+[node name="Actor" type="RichTextLabel" parent="." unique_id=1800077841]
+offset_left = 55.0
+offset_top = 466.0
+offset_right = 279.0
+offset_bottom = 522.0
+theme_override_fonts/normal_font = ExtResource("4_wm3ai")
+theme_override_font_sizes/normal_font_size = 48
+bbcode_enabled = true
+text = "[color=#ff0]Amy"
+horizontal_alignment = 1
+vertical_alignment = 1
