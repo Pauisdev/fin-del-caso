@@ -148,11 +148,11 @@ When the police arrived, they decided to force the door and they find her dead o
 
 **Josh**: Alright! So if we look in here we can find her house?
 
-**System**: Your first interaction is about to start, aren't you excited to finally be doing something?
+**System**: Your first interaction is about to start. What? Did you expect to just laze around?
 
-... That was a joke.
+... Sorry, that was a joke.
 
-This one should be very easy, simply draw a path from where you are to where her house is. I'm sure you can manage, ...right?
+This one should be easy, simply draw a path from where you are to where her house is. I'm sure you can manage, ...right?
 
 There's no need to push any buttons, you'll already be painting from the start. Just move your mouse around.
 
