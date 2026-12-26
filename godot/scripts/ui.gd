@@ -1,6 +1,9 @@
 extends CanvasLayer
 signal finished_execution
 
+const NORMAL_SIZE_TEXT_BOX := preload("uid://dp47tl488p62j")
+const BIG_SIZE_TEXT_BOX := preload("uid://dwae2t4fmr6ik")
+
 ## Caution: Sends finished_execution. Use '_' for a silent alternative.
 func show_speaking():
 	_show_speaking()
@@ -29,6 +32,12 @@ func title(title_text: String) -> void:
 
 ## Doesn't send finished_execution.
 func display_actor(actor_name: String) -> void:
+	if len(actor_name) >= 8:
+		$Actor.size.x = 400.0
+		$TextBox.texture = BIG_SIZE_TEXT_BOX
+	else:
+		$Actor.size.x = 224.0
+		$TextBox.texture = NORMAL_SIZE_TEXT_BOX
 	$Actor.text = "[color=#ff0]" + actor_name
 
 func _ready() -> void:
