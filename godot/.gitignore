@@ -4,3 +4,4 @@
 *.translation
 *.csv.import
 *.png~
+.~lock.*
