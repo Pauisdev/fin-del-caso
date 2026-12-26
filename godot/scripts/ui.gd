@@ -29,7 +29,7 @@ func title(title_text: String) -> void:
 
 ## Doesn't send finished_execution.
 func display_actor(actor_name: String) -> void:
-	$Actor.text = "#[color=#ff0]" + actor_name
+	$Actor.text = "[color=#ff0]" + actor_name
 
 func _ready() -> void:
 	$TextBox.connect("show_finished", on_show_finished)
