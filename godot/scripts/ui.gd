@@ -39,6 +39,7 @@ func on_show_finished():
 	finished_execution.emit()
 
 func _show_speaking():
+	$TextBox/Text.size.x = 550.0
 	$Actor.show()
 	$TextBox.show()
 	$Shadow.show()
@@ -59,5 +60,6 @@ func _hide_all():
 	$Inventory.hide()
 
 func _show_only_textbox():
+	$TextBox/Text.size.x = 903.0
 	$Actor.show()
 	$TextBox.show()
