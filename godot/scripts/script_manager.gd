@@ -23,6 +23,8 @@ func execute_line(line: Array) -> void:
 		match function:
 			"hide all ui": Ui.hide_all()
 			"show only textbox": Ui.show_only_textbox()
+			"show title": Ui.show_title()
+			"hide title": Ui.hide_title()
 	else: # Functions available when talking (title or textbox)
 		Ui.display_actor(actor)
 		match function:

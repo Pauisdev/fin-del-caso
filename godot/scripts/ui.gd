@@ -5,6 +5,16 @@ const NORMAL_SIZE_TEXT_BOX := preload("uid://dp47tl488p62j")
 const BIG_SIZE_TEXT_BOX := preload("uid://dwae2t4fmr6ik")
 
 ## Caution: Sends finished_execution. Use '_' for a silent alternative.
+func hide_title():
+	_hide_title()
+	finished_execution.emit()
+
+## Caution: Sends finished_execution. Use '_' for a silent alternative.
+func show_title():
+	_show_title()
+	finished_execution.emit()
+
+## Caution: Sends finished_execution. Use '_' for a silent alternative.
 func show_speaking():
 	_show_speaking()
 	finished_execution.emit()
@@ -69,6 +79,13 @@ func _hide_all():
 	$Inventory.hide()
 
 func _show_only_textbox():
+	_hide_all()
 	$TextBox/Text.size.x = 903.0
 	$Actor.show()
 	$TextBox.show()
+
+func _hide_title():
+	$Title.hide()
+
+func _show_title():
+	$Title.show()

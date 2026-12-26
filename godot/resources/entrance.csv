@@ -1,7 +1,9 @@
 Actor,Function,English line,Spanish Translation,Notes
 ,Hide all ui,,,
+,Show title,,,
 ,As title,"On this morning, her body guard calls the police since she's not picking up her phone nor answering the door.",,
 ,As title,"When the police arrived, they decided to force the door and they find her dead on the kitchen. After checking around, they decide to call a detective team.",,
+,Hide title,,,
 ,Show only textbox,,,Shows text but without character sprite on the right
 Police officer,,"Thanks for coming, as you were made aware, today at around 9:15 AM we found Ms. Politician Booth dead on her house. We are still unsure about the cause of death and whether this was a normal death or... something more.",,
 Mike Leonard,,"I see. As the leader of this detective team, I can assure you we'll find out what happened as soon as possible.",,
