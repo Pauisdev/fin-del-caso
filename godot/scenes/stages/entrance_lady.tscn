@@ -1,0 +1,10 @@
+[gd_scene format=3 uid="uid://drq4ok3qwb5ls"]
+
+[ext_resource type="Script" uid="uid://dtntgrhmwno4k" path="res://scripts/scene_script.gd" id="1_26q8k"]
+
+[node name="EntranceLady" type="Node3D" unique_id=518225279]
+script = ExtResource("1_26q8k")
+script_file = "uid://bt76cp5bfef16"
+
+[node name="Camera3D" type="Camera3D" parent="." unique_id=874984581]
+current = true

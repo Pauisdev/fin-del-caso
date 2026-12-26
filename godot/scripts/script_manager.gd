@@ -25,6 +25,10 @@ func execute_line(line: Array) -> void:
 			"show only textbox": Ui.show_only_textbox()
 			"show title": Ui.show_title()
 			"hide title": Ui.hide_title()
+		if function.begins_with("go to scene "):
+			var scene_name = function.erase(0, len("go to scene "))
+			var full_scene_name = "res://scenes/stages/" + scene_name + ".tscn"
+			get_tree().change_scene_to_file(full_scene_name)
 	else: # Functions available when talking (title or textbox)
 		Ui.display_actor(actor)
 		match function:
