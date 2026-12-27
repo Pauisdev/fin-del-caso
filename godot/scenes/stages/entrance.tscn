@@ -1,10 +1,31 @@
 [gd_scene format=3 uid="uid://ccgllmgs10b58"]
 
 [ext_resource type="Script" uid="uid://dtntgrhmwno4k" path="res://scripts/scene_script.gd" id="1_qlt1t"]
+[ext_resource type="PackedScene" uid="uid://c63ddjetlohp" path="res://rooms/entrance/entrance.gltf" id="2_ffitr"]
+[ext_resource type="PackedScene" uid="uid://c82uk6ydt5b7m" path="res://scenes/look/unshaded_shader.tscn" id="3_sf804"]
+[ext_resource type="Shader" uid="uid://dyiobvtyxeb6f" path="res://shaders/unshaded_shader.gdshader" id="4_ew3no"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_ew3no"]
+render_priority = 0
+shader = ExtResource("4_ew3no")
+shader_parameter/background_color = Color(0, 0, 0, 1)
+
+[sub_resource type="QuadMesh" id="QuadMesh_sf804"]
+material = SubResource("ShaderMaterial_ew3no")
+size = Vector2(2, 2)
 
 [node name="EntranceStage" type="Node3D" unique_id=1550327472]
 script = ExtResource("1_qlt1t")
 script_file = "uid://vry4otrqtf8b"
 
 [node name="Cam" type="Camera3D" parent="." unique_id=1626594047]
+transform = Transform3D(-0.998886, -0.0012131886, -0.047173038, -0.002144529, 0.99980366, 0.01969747, 0.04713988, 0.01977669, -0.9986925, -1.2785974, 0.5121222, -2.6948013)
 current = true
+
+[node name="blockbench_export" parent="." unique_id=1066725641 instance=ExtResource("2_ffitr")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.7607299, 0, -0.5072578)
+
+[node name="UnshadedShader" parent="." unique_id=1278392136 instance=ExtResource("3_sf804")]
+extra_cull_margin = 16384.0
+mesh = SubResource("QuadMesh_sf804")
+background_color = Color(0.038785275, 0.09578351, 0.25660035, 1)

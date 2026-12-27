@@ -1,0 +1,23 @@
+[gd_scene format=3 uid="uid://c82uk6ydt5b7m"]
+
+[ext_resource type="Shader" uid="uid://dyiobvtyxeb6f" path="res://shaders/unshaded_shader.gdshader" id="1_c78im"]
+[ext_resource type="Script" uid="uid://5ojmflhhrrrd" path="res://scripts/unshaded_scene.gd" id="2_nod0a"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_nod0a"]
+render_priority = 0
+shader = ExtResource("1_c78im")
+shader_parameter/background_color = Color(0, 0, 0, 1)
+
+[sub_resource type="PlaneMesh" id="PlaneMesh_bums5"]
+material = SubResource("ShaderMaterial_nod0a")
+
+[sub_resource type="Environment" id="Environment_c78im"]
+background_mode = 1
+background_color = Color(1, 1, 1, 1)
+
+[node name="UnshadedShader" type="MeshInstance3D" unique_id=1278392136]
+mesh = SubResource("PlaneMesh_bums5")
+script = ExtResource("2_nod0a")
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=675624381]
+environment = SubResource("Environment_c78im")
