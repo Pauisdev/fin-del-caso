@@ -26,7 +26,6 @@ current = true
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.7607299, 0, -0.5072578)
 
 [node name="UnshadedShader" parent="." unique_id=1278392136 instance=ExtResource("3_sf804")]
-visible = false
 extra_cull_margin = 16384.0
 mesh = SubResource("QuadMesh_sf804")
-background_color = Color(0.038785275, 0.09578351, 0.25660035, 1)
+background_color = Color(0.22827896, 0.37383777, 0.77879924, 1)
